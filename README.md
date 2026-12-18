@@ -50,3 +50,7 @@ After setup:
 ## Contributing, License, and Contact
 
 Refer to the project's guidelines for contributions, license details, and contact information.
+
+---
+
+Built by [Dimitrije Dragašević](https://dimitrije.sh).
